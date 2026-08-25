@@ -18,6 +18,7 @@ A clean, responsive single-page character guide and reference hub for **Slay the
 ## Project Structure 
 
 '''text 
+
 /
 |-- index.html    # Main landing page and content 
 |-- style.css     # Custom Styling and responsive design
