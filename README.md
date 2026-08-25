@@ -20,6 +20,6 @@ A clean, responsive single-page character guide and reference hub for **Slay the
 '''text 
 
 /
-|-- index.html    # Main landing page and content 
-|-- style.css     # Custom Styling and responsive design
-|-- Images/       # Character portraits, logos, and UI assets
+|--- index.html    # Main landing page and content 
+|--- style.css     # Custom Styling and responsive design
+|--- Images/       # Character portraits, logos, and UI assets
