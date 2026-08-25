@@ -3,5 +3,6 @@ A clean, responsive single-page character guide and reference hub for **Slay the
 
 ## Preview
 
-![Slay the Spire Guide Preview](Images/slay%20the%20spire.1.png)
 ![Slay the Spire Guide Preview](Images/slay%20the%20spire.2.png)
+![Slay the Spire Guide Preview](Images/slay%20the%20spire.1.png)
+
